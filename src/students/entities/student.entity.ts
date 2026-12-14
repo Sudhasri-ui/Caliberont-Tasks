@@ -11,6 +11,11 @@ export class Student {
   id: number;
 
   @Column()
+schoolId: number;
+
+@Column()
+branchId: number;
+  @Column()
   name: string;
 
   @Column()
@@ -18,4 +23,7 @@ export class Student {
 
   @Column()
   className: string;
+
+  @Column({ type: 'timestamp', nullable: true })
+  deletedAt: Date | null;
 }
